@@ -1,0 +1,109 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg,#f7b2c4,#f2c1d1);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: #f6d5de;
+    padding: 40px 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    width: 350px;
+    position: relative;
+    z-index: 1;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.question {
+    margin: 25px 0;
+    background: #f8e6ec;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.btn-yes {
+    background: #1f1f1f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-no {
+    background: #f1f1f1;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* Pantalla de éxito */
+.success-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,#ff9ecf,#f7b2c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s;
+}
+
+.success-screen.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.success-content h1 {
+    font-size: 50px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.success-content p {
+    font-size: 20px;
+    color: white;
+}
